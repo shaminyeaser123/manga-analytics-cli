@@ -34,4 +34,3 @@ class Manga:
          filter_genres=filter_df[filter_df["genres"].str.contains(genres,case=False)]
          filter_score=filter_genres[filter_genres["score"]>=score]
          iterator(filter_score)
-Manga().search_manga("Naruto")
